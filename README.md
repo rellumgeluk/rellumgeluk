@@ -3,7 +3,7 @@
 </div>
 
 # 👋 **Hi, I’m Nathalia**
-- 🌱 Currently learning cybersecurity fundamentals & computer hardware.
+- 🌱 Currently learning frontend fundamentals & computer hardware.
 - ✉️ You can find me on discord, @miss.understand, for any questions or suggestions.
 
 <!---
