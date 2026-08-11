@@ -4,7 +4,7 @@
 
 # 👋 **Hi, I’m Nathalia**
 - 🌱 Currently learning frontend fundamentals & computer hardware.
-- ✉️ You can find me on discord, @miss.understand, for any questions or suggestions.
+- ✉️ You can find me on discord, @miss.understand, for insights.
 
 <!---
 rellumgeluk/rellumgeluk is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
