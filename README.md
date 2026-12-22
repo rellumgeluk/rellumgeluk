@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/x.gif" width="400">
+  <img src="assets/ascii.gif" width="400">
 </div>
 
 # readme.md
